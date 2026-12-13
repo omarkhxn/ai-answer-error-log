@@ -1,5 +1,7 @@
 # AI error log: 30 AI answers, 16 wrong, and how the checks caught them
 
+> **In plain words:** I asked an AI 30 questions about real UK data, then checked every answer against the full files. 16 were wrong, mostly because the AI only saw the first 50 rows. I turned the errors into 12 checklist rules.
+
 **Question:** if an AI assistant answers an analyst's question from a quick look at a file (column names and the first 50 rows), how often is the answer wrong, and what kind of mistake is it?
 
 I asked an AI stand-in 15 realistic analyst questions about UK public data. It saw only a quick look at each file (column names, the first 50 rows, a summary of those rows), like a chat assistant given a pasted sample. I wrote down every answer first. Then I checked each one against the full files with code.
