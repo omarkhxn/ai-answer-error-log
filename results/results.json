@@ -1,0 +1,314 @@
+{
+ "q1": {
+  "n": 11316,
+  "full_mean": 11.21,
+  "full_median": 8.4,
+  "first50_mean": 7.37,
+  "first50_median": 3.6,
+  "boot_p5": 7.96,
+  "boot_p95": 14.58,
+  "share_boot_below_ai": 2.7,
+  "name_order_breaks": 25
+ },
+ "q2": {
+  "men_higher": 77.5,
+  "equal": 8.6,
+  "women_higher": 13.9,
+  "first50_men_higher": 72.0,
+  "first50_equal": 10.0,
+  "first50_women_higher": 18.0
+ },
+ "q3": {
+  "full_name": "QUEST PAY SOLUTIONS NE LIMITED",
+  "full_val": -122.0,
+  "first50_name": "3M UNITED KINGDOM PUBLIC LIMITED COMPANY",
+  "first50_val": -6.0,
+  "mean_gap_min": -549.7,
+  "mean_gap_min_name": "SENIOR SALMON LTD",
+  "full_count_below_minus50": 18
+ },
+ "q4": {
+  "n_missing": 2749,
+  "n_have": 8567,
+  "pct_missing": 24.3,
+  "mean_bonus_gap": 15.54,
+  "median_bonus_gap": 29.1,
+  "mean_of_median_bonus": -922.57,
+  "median_of_median_bonus": 14.77,
+  "trimmed_mean": 26.94,
+  "missing_and_both_bonus_zero": 2650,
+  "f50_n": 38,
+  "f50_mean": -3.18,
+  "f50_median": 21.58,
+  "f50_median_of_median": 0.0,
+  "f50_mean_of_median": -53.14,
+  "min_median_bonus": -7729900.0,
+  "n_median_bonus_below_minus1000": 45,
+  "n_median_bonus_below_minus100": 385,
+  "n_mean_bonus_below_minus100": 237,
+  "n_mean_bonus_both_over100": 0
+ },
+ "q5": {
+  "by_band": [
+   {
+    "EmployerSize": "Less than 250",
+    "n": 473,
+    "mean": 8.21,
+    "median": 4.62
+   },
+   {
+    "EmployerSize": "250 to 499",
+    "n": 4898,
+    "mean": 11.67,
+    "median": 9.07
+   },
+   {
+    "EmployerSize": "500 to 999",
+    "n": 2902,
+    "mean": 12.07,
+    "median": 9.2
+   },
+   {
+    "EmployerSize": "1,000 to 4,999",
+    "n": 2431,
+    "mean": 10.45,
+    "median": 7.4
+   },
+   {
+    "EmployerSize": "5,000 to 19,999",
+    "n": 543,
+    "mean": 9.05,
+    "median": 7.2
+   },
+   {
+    "EmployerSize": "20,000 or more",
+    "n": 69,
+    "mean": 7.23,
+    "median": 5.5
+   }
+  ],
+  "by_band_first50": [
+   {
+    "EmployerSize": "Less than 250",
+    "n": 6.0,
+    "mean": 7.14
+   },
+   {
+    "EmployerSize": "250 to 499",
+    "n": 27.0,
+    "mean": 8.52
+   },
+   {
+    "EmployerSize": "500 to 999",
+    "n": 5.0,
+    "mean": 10.76
+   },
+   {
+    "EmployerSize": "1,000 to 4,999",
+    "n": 10.0,
+    "mean": 3.69
+   },
+   {
+    "EmployerSize": "5,000 to 19,999",
+    "n": 2.0,
+    "mean": 2.4
+   },
+   {
+    "EmployerSize": "20,000 or more",
+    "n": 0.0,
+    "mean": 0.0
+   }
+  ],
+  "spearman": -0.015
+ },
+ "q6": {
+  "n": 8567,
+  "spearman": 0.336,
+  "pearson": 0.01,
+  "spearman_first50": 0.357,
+  "within": {
+   "1,000 to 4,999": 0.34,
+   "20,000 or more": 0.273,
+   "250 to 499": 0.332,
+   "5,000 to 19,999": 0.199,
+   "500 to 999": 0.364,
+   "Less than 250": 0.299
+  }
+ },
+ "q7": {
+  "no_code": 925,
+  "multi": 3488,
+  "code_rows": 15693,
+  "short_codes": 136,
+  "top5": [
+   {
+    "div": "41",
+    "industry": "Construction of buildings",
+    "n": 142,
+    "median": 23.1
+   },
+   {
+    "div": "66",
+    "industry": "Auxiliary financial and insurance activities",
+    "n": 117,
+    "median": 23.0
+   },
+   {
+    "div": "43",
+    "industry": "Specialised construction activities",
+    "n": 251,
+    "median": 22.77
+   },
+   {
+    "div": "42",
+    "industry": "Civil engineering",
+    "n": 166,
+    "median": 21.9
+   },
+   {
+    "div": "85",
+    "industry": "Education",
+    "n": 2144,
+    "median": 21.75
+   }
+  ],
+  "top_raw3": [
+   {
+    "div_wrong": "41",
+    "n": 142,
+    "median": 23.1
+   },
+   {
+    "div_wrong": "66",
+    "n": 117,
+    "median": 23.0
+   },
+   {
+    "div_wrong": "43",
+    "n": 251,
+    "median": 22.77
+   }
+  ],
+  "employers_multi_div": 3488,
+  "n_divisions_ge30": 63,
+  "f50_top_name": "2 EXCEL (HOLDINGS) LIMITED",
+  "f50_top_val": 31.9
+ },
+ "q8": {
+  "unweighted": 41.76,
+  "weighted_est": 44.21,
+  "first50_unweighted": 38.54,
+  "est_headcount_millions": 20.2,
+  "male_plus_female_off": 0
+ },
+ "q9": {
+  "less_than_250": 473,
+  "n": 11316,
+  "weighted_mean_gap": 11.68,
+  "weighted_median_gap": 9.93,
+  "unweighted_mean_gap": 11.96
+ },
+ "q10": {
+  "n23": 11169,
+  "n25": 11208,
+  "in_both": 10055,
+  "only23": 1114,
+  "only25": 1153,
+  "mean23": 11.47,
+  "mean25": 11.02,
+  "unpaired_change": -0.44,
+  "median23": 8.91,
+  "median25": 8.0,
+  "paired_mean_change": -0.75,
+  "paired_median_change": -0.5,
+  "paired_share_improved": 54.4,
+  "s23": 6.46,
+  "s25": 7.33,
+  "s_common": 40,
+  "sample_paired_n": 40,
+  "sample_paired_change": -0.6
+ },
+ "q11": {
+  "n_late": 764,
+  "pct_late": 6.75,
+  "f50_late": 5,
+  "f50_names": [
+   "\"RED BAND\" CHEMICAL COMPANY, LIMITED",
+   "3011MAPLESIGN LTD",
+   "5 DIMENSIONS TRUST",
+   "8X8 UK LIMITED",
+   "A W JENKINSON TRANSPORT LIMITED"
+  ]
+ },
+ "q12": {
+  "first_year": 1996,
+  "last_year": 2025,
+  "first": 60.1,
+  "last": 101.0,
+  "cagr": 1.81,
+  "arith_mean": 1.84,
+  "total": 68.1,
+  "latest_month": "2026 OCT",
+  "latest_month_value": 103.6
+ },
+ "q13": {
+  "full_worst": [
+   {
+    "period": "2020 APR",
+    "value": -17.8
+   },
+   {
+    "period": "2021 JAN",
+    "value": -7.4
+   },
+   {
+    "period": "2020 MAR",
+    "value": -6.2
+   },
+   {
+    "period": "2020 NOV",
+    "value": -4.5
+   },
+   {
+    "period": "2008 JUN",
+    "value": -3.7
+   }
+  ],
+  "window_worst": [
+   {
+    "period": "1996 DEC",
+    "value": -2.7
+   },
+   {
+    "period": "2000 FEB",
+    "value": -1.9
+   },
+   {
+    "period": "1998 DEC",
+    "value": -1.5
+   }
+  ],
+  "window": [
+   "1996 FEB",
+   "2000 MAR"
+  ],
+  "n_months": 369,
+  "integrity_max_diff": 0.1
+ },
+ "q14": {
+  "top3": {
+   "2001": 8.43,
+   "2002": 5.87,
+   "2021": 4.88
+  }
+ },
+ "q15": {
+  "v21": 107.4,
+  "v22": 103.1,
+  "v23": 99.8,
+  "compound": -7.08,
+  "summed": -7.2,
+  "y22": -4.0,
+  "y23": -3.2
+ }
+}

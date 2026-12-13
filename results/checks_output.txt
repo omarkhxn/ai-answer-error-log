@@ -1,0 +1,187 @@
+
+==============================================================================
+Q1: Average median hourly gap, 2024 file
+==============================================================================
+employers in file: 11316
+AI figure reproduced from first 50 rows: mean 7.37, median 3.60
+FULL file: mean 11.21, median 8.40
+2,000 random 50-row samples: 5th to 95th percentile of the mean = 7.96 to 14.58
+share of random samples with a mean at or below the AI's 7.37: 2.7%
+first-50 rows are sorted by name: first "'PRIFYSGOL ABERYSTWYTH' AND 'ABERYSTWYTH UNIVERSITY'", last 'A.CLARKE & CO.(SMETHWICK)LIMITED'
+file is in name order: only 25 order breaks in 11316 rows, so the first 50 rows are all names that sort first (symbols, digits, early 'A')
+
+==============================================================================
+Q2: Share of employers where men's median hourly pay is higher
+==============================================================================
+FULL: men higher 77.5%, equal 8.6%, women higher 13.9%
+first 50 (AI): men higher 72.0%, equal 10.0%, women higher 18.0%
+
+==============================================================================
+Q3: Biggest median gap in favour of women
+==============================================================================
+FULL file, 3 lowest median gaps:
+                  EmployerName  DiffMedianHourlyPercent  DiffMeanHourlyPercent   EmployerSize
+QUEST PAY SOLUTIONS NE LIMITED                  -122.00                 -43.00 1,000 to 4,999
+         CHASE MEDICAL LIMITED                   -95.12                 -41.78     250 to 499
+        INDIGO SUN RETAIL LTD.                   -92.90                  31.10     500 to 999
+first 50 rows, lowest median gap (AI's answer):
+                            EmployerName  DiffMedianHourlyPercent
+3M UNITED KINGDOM PUBLIC LIMITED COMPANY                     -6.0
+bounds check: DiffMedianHourlyPercent min -122.0, max 100.0; values at exactly 100 or -100: 3
+
+==============================================================================
+Q4: Average bonus gap
+==============================================================================
+missing bonus gap: 2749 of 11316 (24.3%)
+of those missing, both male and female bonus % are 0: 2650
+FULL mean bonus gap (mean measure): mean 15.54, median 29.1, 5-95% trimmed mean 26.94
+FULL median bonus gap (median measure): mean -922.57, median 14.77
+outliers: lowest median bonus gap -7,729,900%; 45 employers below -1000%; 385 below -100%
+first 50 rows reproduce AI: n=38, mean of mean-gap -3.18, mean of median-gap -53.14, median of mean-gap 21.58
+
+==============================================================================
+Q5: Gap by employer size band
+==============================================================================
+FULL file by band:
+                    n   mean  median
+EmployerSize                        
+Less than 250     473   8.21    4.62
+250 to 499       4898  11.67    9.07
+500 to 999       2902  12.07    9.20
+1,000 to 4,999   2431  10.45    7.40
+5,000 to 19,999   543   9.05    7.20
+20,000 or more     69   7.23    5.50
+first 50 rows by band (AI):
+                    n   mean
+EmployerSize                
+Less than 250     6.0   7.14
+250 to 499       27.0   8.52
+500 to 999        5.0  10.76
+1,000 to 4,999   10.0   3.69
+5,000 to 19,999   2.0   2.40
+20,000 or more    NaN    NaN
+Spearman correlation, size band rank vs median gap, full file: -0.015
+
+==============================================================================
+Q6: Does the bonus gap cause the hourly gap?
+==============================================================================
+FULL file, employers with both gaps: n=8567; Spearman 0.336; Pearson 0.010
+first 50 rows Spearman: 0.357
+Spearman within each size band (so size cannot explain the link):
+EmployerSize
+1,000 to 4,999     0.340
+20,000 or more     0.273
+250 to 499         0.332
+5,000 to 19,999    0.199
+500 to 999         0.364
+Less than 250      0.299
+A correlation is the most this data can show. It has no pay-policy, role or hours data, so it cannot test cause.
+
+==============================================================================
+Q7: Industry (SIC code) with the biggest gap
+==============================================================================
+employers with no SIC code: 925; with 2+ codes: 3488; code rows after splitting: 15693
+codes with only 4 digits (leading zero lost, sections 01 to 09): 136
+Top 5 divisions (2-digit SIC), at least 30 employers, median of median gap:
+                                         industry     n  median
+div                                                            
+41                      Construction of buildings   142   23.10
+66   Auxiliary financial and insurance activities   117   23.00
+43            Specialised construction activities   251   22.77
+42                              Civil engineering   166   21.90
+85                                      Education  2144   21.75
+Bottom 3:
+                              industry    n  median
+div                                                
+88   Social work without accommodation  292     0.0
+93    Sports, amusement and recreation  253     0.0
+80          Security and investigation   72     0.0
+Same top 3 if the lost leading zero is NOT restored (wrong division labels):
+             n  median
+div_wrong             
+41         142   23.10
+66         117   23.00
+43         251   22.77
+employers counted more than once in a division table: 3488 (33.6% of employers with a code)
+first-50 largest median gap (AI said 2 Excel (Holdings) Ltd):
+              EmployerName SicCodes  DiffMedianHourlyPercent
+2 EXCEL (HOLDINGS) LIMITED    64209                     31.9
+
+==============================================================================
+Q8: Women's share of the top pay quartile
+==============================================================================
+FULL, each employer counted once: 41.76%
+FULL, weighted by employer-size band midpoints (rough, bands not exact headcounts): 44.21%
+first 50 (AI): 38.54%
+approx employees covered by file (midpoints): 20.2 million; employers with male+female top quartile not summing to 100: 0
+
+==============================================================================
+Q9: UK overall gender pay gap from this file
+==============================================================================
+employers per size band:
+EmployerSize
+Less than 250       473
+250 to 499         4898
+500 to 999         2902
+1,000 to 4,999     2431
+5,000 to 19,999     543
+20,000 or more       69
+file mean of mean gap 11.96, file mean of median gap 11.21
+weighted by band midpoints: mean-gap 11.68, median-gap 9.93
+first 50 rows reproduce AI: mean of mean-gap 8.24, mean of median-gap 7.37
+Scope: every size band except the first is 250 or more staff, so this file is employers over a size line, not the whole workforce.
+
+==============================================================================
+Q10: Has the gap improved, 2023 file to 2025 file?
+==============================================================================
+employers: 2023 11169, 2025 11208, in both 10055, only 2023 1114, only 2025 1153
+FULL, all employers each year: mean median-gap 2023 11.47, 2025 11.02, change -0.44
+FULL, same employers only (n=10055): mean change -0.75, median change -0.5, share with a smaller gap 54.4%
+first 50 reproduce AI: 2023 6.46, 2025 7.33; employers in both samples 40; paired change -0.6
+
+==============================================================================
+Q11: Share of employers reporting late
+==============================================================================
+FULL: 764 of 11316 late = 6.75%
+first 50: 5 late = 10%: ['"RED BAND" CHEMICAL COMPANY, LIMITED', '3011MAPLESIGN LTD', '5 DIMENSIONS TRUST', '8X8 UK LIMITED', 'A W JENKINSON TRANSPORT LIMITED']
+
+==============================================================================
+Q12: Average annual growth of retail volume, 1996 to latest year
+==============================================================================
+annual index 1996=60.1, 2025=101.0; total change 68.1%
+compound annual growth (CAGR): 1.81%; arithmetic mean of yearly % changes: 1.84%
+latest month in the file: 2026 OCT = 103.6
+
+==============================================================================
+Q13: Biggest monthly fall in retail volume
+==============================================================================
+monthly rows: 369, first 1996 FEB, last 2026 OCT
+5 biggest monthly falls, full series:
+  period  value
+2020 APR  -17.8
+2021 JAN   -7.4
+2020 MAR   -6.2
+2020 NOV   -4.5
+2008 JUN   -3.7
+AI saw rows 1996 FEB to 2000 MAR; biggest falls in that window:
+  period  value
+1996 DEC   -2.7
+2000 FEB   -1.9
+1998 DEC   -1.5
+integrity check: published m/m vs m/m implied by the index file, max abs difference 0.10 points over 369 months (index rounded to 1 decimal)
+
+==============================================================================
+Q14: Strongest annual growth
+==============================================================================
+top 3 years by % growth in the annual index:
+year
+2001    8.43
+2002    5.87
+2021    4.88
+
+==============================================================================
+Q15: Fall over 2022 and 2023 combined
+==============================================================================
+2021 107.4, 2022 103.1, 2023 99.8: 2022 -4.0%, 2023 -3.2%; compounded -7.08%, simple sum -7.20%
+
+wrote results/results.json
